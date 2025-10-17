@@ -1,0 +1,862 @@
+/* XL Device :1200px. */
+
+@media screen and (max-width: 1660px) {
+   .main-menu nav ul li a {
+      font-size: 16px;
+   }
+
+   .main-menu nav ul {
+      gap: 40px;
+   }
+
+   .common-btn {
+      font-size: 16px;
+      padding: 16px 45px;
+   }
+
+   .header-logo a {
+      width: 180px;
+   }
+
+   .main-menu nav ul li a.active::before {
+      bottom: -38px;
+   }
+
+   .booking-select-step {
+      width: 235px;
+   }
+
+   .cruise-wrapper {
+      gap: 28px;
+   }
+
+   .booking-step input {
+      padding: 14px 14px;
+      font-size: 15px;
+   }
+
+   .booking-step {
+      width: 200px;
+   }
+
+   .cruise-select {
+      font-size: 16px;
+      line-height: 52px;
+      height: 52px;
+   }
+
+   .booking-step label {
+      font-size: 18px;
+      line-height: 22px;
+      margin-bottom: 8px;
+   }
+
+   .cruise-title h3 {
+      font-size: 28px;
+      line-height: 40px;
+   }
+
+   .about-counter {
+      gap: 38px;
+   }
+
+   .common-title h2 {
+      font-size: 48px;
+      line-height: 58px;
+      margin-bottom: 36px;
+   }
+
+   .feature-content {
+      height: 200px;
+      padding: 28px 35px;
+   }
+
+   .party-icon img {
+      height: 70px;
+   }
+
+   .party-icon {
+      width: 88px;
+   }
+
+   .party-content h4 {
+      font-size: 26px;
+      margin-bottom: 10px;
+   }
+
+   .main-menu nav ul li a:hover::before {
+      bottom: -37px;
+   }
+
+   .party-area {
+      padding-top: 140px;
+      padding-bottom: 90px;
+   }
+
+   .party-content p {
+      font-size: 18px;
+      line-height: 26px;
+      margin-bottom: 16px;
+   }
+
+   .testimonial-content {
+      padding: 60px 30px;
+      padding-bottom: 45px;
+      height: 492px;
+   }
+
+   .testimonial-area .owl-nav button.owl-prev {
+      right: 66px;
+   }
+
+   .testimonial-area .owl-nav button {
+      right: 20px;
+   }
+
+   .testimonial-content p {
+      font-size: 18px;
+      line-height: 28px;
+      margin-bottom: 50px;
+   }
+
+   .counter-item h3 {
+      font-size: 50px;
+      line-height: 65px;
+      gap: 15px;
+   }
+
+   .hero-area {
+      padding-top: 190px;
+   }
+}
+
+@media screen and (max-width: 1449px) {
+   .header-area .container {
+      max-width: 100%;
+   }
+
+   .main-menu nav ul {
+      gap: 26px;
+   }
+
+   .header-logo a {
+      width: 160px;
+   }
+
+   .header-items {
+      width: 41%;
+      gap: 20px;
+   }
+
+   .common-btn {
+      font-size: 16px;
+      padding: 16px 40px;
+   }
+
+   .main-menu nav ul li a:hover::before {
+      bottom: -31px;
+   }
+
+   .main-menu nav ul li a.active::before {
+      bottom: -31px;
+   }
+
+   .header-top-left {
+      gap: 27px;
+   }
+
+   .hero-content h1 {
+      font-size: 56px;
+      line-height: 65px;
+   }
+
+   .cruise-wrapper {
+      gap: 15px;
+      flex-wrap: wrap;
+   }
+
+   .hero-bottom-right {
+      padding: 40px 34px;
+      padding-bottom: 68px;
+   }
+
+   .party-single-card {
+      flex-direction: column;
+   }
+
+   .counter-item h3 {
+      font-size: 45px;
+      line-height: 55px;
+   }
+
+   .counter-item h3 span {
+      font-size: 20px;
+   }
+
+   .counter-item p {
+      font-size: 16px;
+      line-height: 20px;
+   }
+
+   .feature-content h3 {
+      font-size: 40px;
+      line-height: 48px;
+   }
+
+   .feature-card {
+      height: 590px;
+   }
+
+   .owner-details {
+      margin-top: -75px;
+   }
+}
+
+
+/* LG Device :992px. */
+
+@media screen and (max-width: 1199px) {
+   #offcanvasExample {
+      background-color: #000000a1;
+   }
+
+   .offcanvas__menu ul li {
+      display: block;
+      padding: 5px 0;
+      border-bottom: 1px solid #fff;
+   }
+
+   .offcanvas__menu ul li a {
+      display: block;
+      padding: 6px 0;
+      color: #fff;
+      transition: all .3s ease-in-out;
+   }
+
+   .offcanvas__menu ul li:hover a {
+      padding-left: 4px;
+   }
+
+   .offcanvas__menu {
+      margin-bottom: 40px;
+   }
+
+   .header-btn {
+      margin-top: 20px;
+   }
+
+   .header-top-inner {
+      flex-direction: column;
+      gap: 30px;
+   }
+
+   .header-top-left {
+      flex-direction: column;
+   }
+
+   .header-top-left a {
+      padding: 0 !important;
+      border: 0 !important;
+   }
+
+   .btn-close {
+      opacity: 1;
+      filter: brightness(0) invert(1);
+   }
+
+   .header-area {
+      top: 0;
+   }
+
+   .open-menu {
+      font-size: 25px;
+      color: #000;
+   }
+
+   .hero-bottom-block {
+      flex-direction: column;
+   }
+
+   .cruise-title {
+      text-align: center;
+   }
+
+   .cruise-wrapper {
+      gap: 30px;
+      justify-content: center;
+   }
+
+   .hero-bottom-right::after {
+      left: -500px;
+      height: 100%;
+   }
+
+   .hero-bottom-right {
+      padding: 40px 0;
+   }
+
+   .hero-video {
+      margin: 0 auto;
+   }
+
+
+   .common-title h2 {
+      font-size: 42px;
+      line-height: 50px;
+      margin-bottom: 22px;
+   }
+
+   .common-title.mb-55 {
+      margin-bottom: 30px;
+   }
+
+   .feature-card {
+      height: 540px;
+   }
+
+   .about-area {
+      padding-top: 80px;
+      padding-bottom: 70px;
+   }
+
+   .owner-details {
+      margin-top: -60px;
+   }
+
+   .single-travel-wrapper .common-title h2 {
+      margin-bottom: 15px;
+   }
+
+
+   .blog-thumb {
+      margin-bottom: 25px;
+   }
+
+   .nice-select::after {
+      margin-top: -8px;
+   }
+
+   .blog-card-content h4 {
+      font-size: 24px;
+      min-height: 69px;
+      line-height: 33px;
+      margin-bottom: 20px;
+   }
+
+   .feature-content h3 {
+      font-size: 32px;
+      line-height: 38px;
+   }
+
+   .feature-content {
+      height: 170px;
+      padding: 15px 35px;
+   }
+
+   .counter-item p {
+      font-size: 17px;
+      line-height: 19px;
+   }
+
+   .hero-content h3 {
+      font-size: 43px;
+      margin-bottom: 16px;
+   }
+
+   .hero-content {
+      max-width: 800px;
+      padding: 50px 35px;
+      margin: 0 auto;
+      text-align: center;
+      margin-bottom: 115px;
+   }
+
+   .about-counter {
+      justify-content: center;
+      text-align: ;
+   }
+
+   .about-thumb {
+      max-width: 100%;
+   }
+
+   .about-title {
+      text-align: center;
+   }
+
+   .about-title h2 {
+      margin: 0 auto;
+      margin-bottom: 20px;
+   }
+
+   .feature-content {
+      height: 150px;
+   }
+
+   .feature-content h3 {
+      font-size: 26px;
+      line-height: 31px;
+   }
+
+   .history-inner-block .row {
+      flex-direction: column-reverse;
+   }
+
+   .history-thumb {
+      max-width: 500px;
+      height: auto;
+   }
+
+   .history-area {
+      padding-bottom: 20px;
+      height: auto;
+   }
+
+   .owner-details {
+      margin-top: 150px;
+   }
+
+   .travel-thumb {
+      position: unset !important;
+      width: 100%;
+   }
+
+   .single-travel-wrapper .common-title p {
+      margin-bottom: 25px;
+   }
+
+   .travel-inner-block .single-travel-wrapper:first-child {
+      margin-bottom: 50px;
+   }
+
+   .party-single-card {
+      flex-direction: unset;
+   }
+
+   .party-right-block {
+      margin-top: 50px;
+   }
+
+   .common-title.mb-75 {
+      margin-bottom: 30px;
+   }
+
+   .testimonial-area .owl-nav button {
+      top: -61px;
+      right: 20px;
+   }
+
+   .newsletter-form-field form {
+      flex-direction: column;
+   }
+
+   .newsletter-form-field form input {
+      font-size: 16px;
+      padding: 16px 20px;
+   }
+
+   .newsletter-form-field form button {
+      padding: ;
+      font-size: 18px;
+      width: 100%;
+   }
+
+   .fotter-menu-area>.row {
+      --bs-gutter-x: 28px;
+   }
+
+   .newsletter-btns a {
+      padding: 11px 38px;
+      font-size: 20px;
+      padding-left: 30px;
+   }
+}
+
+
+/* MD Device :768px. */
+
+@media screen and (max-width: 991px) {
+   .hero-content h3 {
+      font-size: 32px;
+      margin-bottom: 16px;
+   }
+
+   .hero-content h1 {
+      font-size: 42px;
+      line-height: 55px;
+   }
+
+   .counter-item h3 {
+      font-size: 38px;
+      line-height: 48px;
+      gap: 15px;
+      justify-content: center;
+   }
+
+   .common-title h5 {
+      margin-bottom: 8px;
+      line-height: 26px;
+      font-size: 16px;
+   }
+
+   .common-title h2 {
+      font-size: 32px;
+      line-height: 40px;
+      margin-bottom: 22px;
+   }
+
+   .footer-newsletter {
+      max-width: 100%;
+   }
+
+   .newsletter-form-field form {
+      flex-direction: unset;
+   }
+
+   .newsletter-form-field form button {
+      width: auto;
+   }
+}
+
+
+/* SM Small Device :320px. */
+
+@media screen and (max-width: 767px) {
+   .header-logo a {
+      width: 120px;
+   }
+
+   .hero-area {
+      padding-top: 130px;
+   }
+
+   .hero-content {
+      max-width: 800px;
+      padding: 35px 18px;
+      margin: 0 auto;
+      text-align: center;
+      margin-bottom: 85px;
+   }
+
+   .hero-content h3 {
+      font-size: 25px;
+      margin-bottom: 16px;
+   }
+
+   .hero-content h1 {
+      font-size: 32px;
+      line-height: 39px;
+   }
+
+   .hero-video {
+      width: 100%;
+      height: 200px;
+   }
+
+   .play__button {
+      height: 50px;
+      width: 50px;
+      font-size: 15px;
+      border-width: 5px;
+   }
+
+   .hero-bottom-right::after {
+      height: 100%;
+   }
+
+   .booking-step {
+      width: 100%;
+   }
+
+   .about-thumb {
+      height: auto;
+   }
+
+   .counter-item h3 {
+      font-size: 38px;
+      line-height: 36px;
+   }
+
+   .counter-item h3 span {
+      font-size: 16px;
+   }
+
+   .about-counter {
+      gap: 20px;
+      flex-wrap: wrap;
+   }
+
+   .about-title p {
+      margin-bottom: 20px;
+   }
+
+   .common-title.mb-55 {
+      margin-bottom: 20px;
+   }
+
+   .owl-nav button {
+      top: auto;
+      bottom: -56px;
+   }
+
+   .feature-area {
+      margin: 0;
+      padding-bottom: 100px;
+   }
+
+   .common-title h2 {
+      font-size: 28px;
+      line-height: 35px;
+      margin-bottom: 15px !important;
+   }
+
+   .common-title p {
+      font-size: 16px;
+      line-height: 26px;
+   }
+
+   .history-inner-block .common-title {
+      text-align: center;
+   }
+
+   .history-inner-block .common-title p {
+      margin-bottom: 20px;
+   }
+
+   .owner-profile-pic {
+      max-width: 100px;
+      top: -57px;
+      height: 113px;
+   }
+
+   .owner-content h5 {
+      font-size: 18px;
+      line-height: 28px;
+   }
+
+   .owner-content p {
+      font-size: 16px;
+      line-height: 26px;
+      margin-bottom: 20px;
+   }
+
+   .travel-area {
+      margin-top: 42px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+   }
+
+   .travel-thumb {
+      height: auto;
+   }
+
+   .travel-area .common-title {
+      text-align: center;
+   }
+
+   .party-area {
+      padding-block: 50px;
+   }
+
+   .party-left-block .common-title {
+      text-align: center;
+   }
+
+   .party-left-block .common-title p {
+      margin-bottom: 34px;
+   }
+
+   .party-right-block {
+      flex-direction: column;
+      gap: 40px;
+   }
+
+   .party-card-block:nth-child(2) {
+      margin: 0;
+   }
+
+   .party-single-card {
+      flex-direction: column;
+      text-align: center;
+   }
+
+   .party-icon {
+      margin: 0 auto;
+   }
+
+   .gallery-area {
+      margin: 0;
+      padding-bottom: 100px;
+   }
+
+   .common-title.mb-70 {
+      margin-bottom: 20px;
+   }
+
+   .gallery-area {
+      padding-top: 50px;
+   }
+
+   .testimonial-area .owl-nav button {
+      right: 12px;
+   }
+
+   .testimonial-area .owl-nav button.owl-prev {
+      right: 61px;
+   }
+
+   .testimonial-content {
+      padding: 20px;
+      height: 300px;
+   }
+
+   .testimonial-content p {
+      font-size: 14px;
+      line-height: 22px;
+      margin-bottom: 16px;
+   }
+
+   .testimonial-content a {
+      font-size: 20px;
+      line-height: 20px;
+      margin-bottom: 10px;
+   }
+
+   .testimonial-thumb {
+      height: 300px;
+   }
+
+   .blog-top-block {
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 20px;
+   }
+
+   .blog-top-block .common-title h2 {
+      margin: 0 !important;
+   }
+
+   .blog-card-content h4 {
+      font-size: 20px;
+      line-height: 27px;
+      margin-bottom: 15px;
+      min-height: auto;
+   }
+
+   .blog-card-content p {
+      font-size: 16px;
+   }
+
+   .blog-card-content a {
+      font-size: 16px;
+   }
+
+   .footer-bottom-block {
+      flex-direction: column;
+      gap: 15px;
+   }
+
+   .newsletter-btns a {
+      font-size: 16px;
+   }
+
+   .newsletter-form-field form {
+      flex-direction: column;
+   }
+
+   .newsletter-form-field form button {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+   }
+
+   .footer-widget h4 {
+      font-size: 20px;
+      margin-bottom: 38px;
+   }
+
+   .footer-widget h4::before {
+      top: 40px;
+   }
+
+   .footer-address a {
+      font-size: 16px;
+   }
+
+   .footer-logo a img {
+      height: 100px;
+   }
+
+   .footer-logo {
+      justify-content: center;
+      display: flex;
+   }
+
+   .cruise-select .list {
+      height: 135px;
+   }
+
+   .feature-content h3 {
+      font-size: 20px;
+      line-height: 26px;
+   }
+
+   .feature-card {
+      height: 375px;
+   }
+
+   .feature-content {
+      height: 130px;
+      padding: 10px 25px;
+   }
+
+   .feature-content h3 {
+      font-size: 20px;
+      line-height: 26px;
+   }
+
+   .history-thumb {
+      margin: 0 auto;
+   }
+
+   .gallery-thumb {
+      height: 375px;
+   }
+}
+
+
+/* SM Small Device :550px. */
+
+@media screen and (max-width: 575px) {
+   .common-title h2 {
+      font-size: 25px;
+      line-height: 35px;
+   }
+
+   .common-title p {
+      font-size: 14px;
+      line-height: 22px;
+   }
+
+   .counter-item h3 {
+      font-size: 32px;
+      line-height: 32px;
+   }
+
+   .counter-item p {
+      font-size: 14px;
+      line-height: 16px;
+   }
+
+   .feature-content {
+      width: 100%;
+   }
+
+   .owner-content h5 {
+      line-height: 24px;
+   }
+
+   .owner-content p {
+      line-height: 22px;
+   }
+}
